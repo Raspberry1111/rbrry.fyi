@@ -5,6 +5,7 @@
   const redirects: Record<string, string> = {
     "now-we-are-talking": "https://youtube.com/shorts/QI44ihdYD9k",
     "i-was-a-kid": "https://youtube.com/shorts/5w_sI-x6FjA",
+    gwen: "https://youtu.be/RN10wnoPqJ0?t=8s",
   };
 
   onMount(() => {
@@ -21,7 +22,7 @@
     let destination = redirects[slug];
 
     if (slug === "r") {
-      const keys = Object.keys(redirects);
+      const keys = ["now-we-are-talking", "i-was-a-kid"];
       const randomKey = keys[Math.floor(Math.random() * keys.length)];
       destination = redirects[randomKey];
     }

@@ -5,9 +5,6 @@ import { sveltePreprocess } from "svelte-preprocess";
 const config = {
   kit: {
     adapter: adapter(),
-    prerender: {
-      entries: ["/s/now-we-are-talking", "/s/i-was-a-kid", "/s/r"],
-    },
     csp: {
       mode: "auto",
       directives: {
